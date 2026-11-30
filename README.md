@@ -39,6 +39,10 @@ model as `oneclaw_list_vaults` and `oneclaw_list_secret_keys`.
 
 ## Demo (real output)
 
+![vault-concierge demo: an expiry and audit question answered from tool calls, then a refused request for a secret value](demo.gif)
+
+To re-record it: `vhs demo.tape` (needs [VHS](https://github.com/charmbracelet/vhs) and a filled-in `.env`).
+
 ```text
 $ npm run ask -- "Which secrets across my vaults expire in the next 7 days, and who read anything today?"
 tool calls:
