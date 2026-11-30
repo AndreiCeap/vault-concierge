@@ -1,0 +1,26 @@
+{
+  "name": "vault-concierge",
+  "version": "0.1.0",
+  "description": "Ask your 1Claw org questions in plain English. The model sees metadata, never secret values.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "ask": "node --env-file-if-exists=.env src/concierge.ts",
+    "build": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file-if-exists=.env --test test/smoke.test.ts"
+  },
+  "dependencies": {
+    "@1claw/sdk": "^0.63.7",
+    "@ai-sdk/google": "^4.0.129",
+    "ai": "^7.0.185"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}
